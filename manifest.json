@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "name": "cards.json",
+      "hash": "E10C2D0A2BDB8CD3E4C19BDE4B2662957CC8EDBAEDD86959D7E2265605BC0821"
+    },
+    {
+      "name": "fx.json",
+      "hash": "6435E9355FC0BD5B6745FDED12E9846A13591A2DA09B53CB07C10DC3EC057132"
+    },
+    {
+      "name": "keywords.json",
+      "hash": "DB12919449738682E9FB1E7570A16A08A3E369A9E93C1237A1337F508CF44521"
+    },
+    {
+      "name": "rules.json",
+      "hash": "AC534742195EFB9967F70232F7A47CCEBC6D7630481F17C4CEFAE9B93ADD70BD"
+    },
+    {
+      "name": "ui.json",
+      "hash": "A227DB2187CD72E6582FF98C1E6A14C7EBBC986B4297550F4C7788D410842628"
+    },
+    {
+      "name": "affiliations.json",
+      "hash": "122F56ECA1D1A26579A5AFC92ACDD58CCC927BC152E48B9AEAE3048545531E88"
+    },
+    {
+      "name": "sampledecks.json",
+      "hash": "C70813BCAB6F4DA51E2789056D1B983360D9032B34AE97B2D1A8C8DFE0BE6996"
+    }
+  ]
+}
